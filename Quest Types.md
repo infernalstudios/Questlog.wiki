@@ -1,4 +1,3 @@
-# Quest Types
 ### `"questlog:stat"`
 Uses the player's stats to track progress. 
 

@@ -1,5 +1,3 @@
-# Quest Definitions
-
 To add quest definitions, you need to create a JSON file for each quest. These JSON files should be placed in the `quests` directory of your mod's resources. The JSON file should contain the following fields:
 
 - `type`: Determines the type of the quest. A full list is viewable in the [Quest Types](#quest-types) section.

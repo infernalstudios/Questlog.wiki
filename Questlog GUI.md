@@ -1,5 +1,3 @@
-### Questlog GUI
-
 The Questlog screen can be opened by pressing the `GRAVE_ACCENT` key (`~` or `` ` `` on most keyboards).
 This key can be reconfigured in the game's controls settings.
 

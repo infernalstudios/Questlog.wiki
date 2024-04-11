@@ -1,4 +1,3 @@
-### Questlog Commands
 Questlog provides several admin commands for managing quests:
 
 - `/questlog help`: Self-explanatory.
