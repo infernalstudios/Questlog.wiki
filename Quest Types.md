@@ -1,4 +1,4 @@
-### `"questlog:stat"`
+### `questlog:stat`
 Uses the player's stats to track progress. 
 
 Additional definition fields:
@@ -87,49 +87,49 @@ Additional definition fields:
  - `minecraft:interact_with_smithing_table`
 </details>
 
-### `"questlog:block_mine"`
+### `questlog:block_mine`
 Tracks the number of blocks mined by the player.
 
 Additional definition fields:
     - `block`: The block to track.
 
-### `"questlog:item_craft"`
+### `questlog:item_craft`
 Tracks the number of items crafted by the player.
 
 Additional definition fields:
     - `item`: The item to track.
 
-### `"questlog:item_drop"`
+### `questlog:item_drop`
 Tracks the number of items dropped by the player.
 
 Additional definition fields:
     - `item`: The item to track.
 
-### `"questlog:item_break"`
+### `questlog:item_break`
 Tracks the number of items broken (ex. shovel) by the player.
 
 Additional definition fields:
     - `item`: The item to track.
 
-### `"questlog:item_pick_up"`
+### `questlog:item_pick_up`
 Tracks the number of items picked up by the player.
 
 Additional definition fields:
     - `item`: The item to track.
 
-### `"questlog:item_use"`
+### `questlog:item_use`
 Tracks the number of items used (ex. fishing rod) by the player.
 
 Additional definition fields:
     - `item`: The item to track.
 
-### `"questlog:entity_kill"`
+### `questlog:entity_kill`
 Tracks the number of entities killed by the player.
 
 Additional definition fields:
     - `entity`: The entity to track.
 
-### `"questlog:entity_death"`
+### `questlog:entity_death`
 Tracks the number of times the player has died to a specific entity.
 
 Additional definition fields:
