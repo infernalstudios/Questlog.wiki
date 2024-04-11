@@ -2,8 +2,9 @@
 Uses the player's stats to track progress. 
 
 Additional definition fields:
-    - `stat`: The stat to track. See below for a list of valid stats.
-    - `trackSinceStart` (optional, default: true):<br>
+
+- `stat`: The stat to track. See below for a list of valid stats.
+- `trackSinceStart` (optional, default: true):<br>
       If true, the stat's value will be tracked since the creation of the quest.<br>
       If false, the stat's value will be the player's total stat value.
 
@@ -91,48 +92,56 @@ Additional definition fields:
 Tracks the number of blocks mined by the player.
 
 Additional definition fields:
-    - `block`: The block to track.
+
+- `block`: The block to track.
 
 ### `questlog:item_craft`
 Tracks the number of items crafted by the player.
 
 Additional definition fields:
-    - `item`: The item to track.
+
+- `item`: The item to track.
 
 ### `questlog:item_drop`
 Tracks the number of items dropped by the player.
 
 Additional definition fields:
-    - `item`: The item to track.
+
+- `item`: The item to track.
 
 ### `questlog:item_break`
 Tracks the number of items broken (ex. shovel) by the player.
 
 Additional definition fields:
-    - `item`: The item to track.
+
+- `item`: The item to track.
 
 ### `questlog:item_pick_up`
 Tracks the number of items picked up by the player.
 
 Additional definition fields:
-    - `item`: The item to track.
+
+- `item`: The item to track.
 
 ### `questlog:item_use`
 Tracks the number of items used (ex. fishing rod) by the player.
 
 Additional definition fields:
-    - `item`: The item to track.
+
+- `item`: The item to track.
 
 ### `questlog:entity_kill`
 Tracks the number of entities killed by the player.
 
 Additional definition fields:
-    - `entity`: The entity to track.
+
+- `entity`: The entity to track.
 
 ### `questlog:entity_death`
 Tracks the number of times the player has died to a specific entity.
 
 Additional definition fields:
-    - `entity`: The entity to track.
+
+- `entity`: The entity to track.
 
   
