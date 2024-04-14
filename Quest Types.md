@@ -95,53 +95,117 @@ Additional definition fields:
 
 - `block`: The block to track.
 
-### `questlog:item_craft`
-Tracks the number of items crafted by the player.
+### `questlog:block_place`
+Tracks the number of blocks placed by the player.
 
 Additional definition fields:
 
-- `item`: The item to track.
+- `block`: The block to track.
 
-### `questlog:item_drop`
-Tracks the number of items dropped by the player.
-
-Additional definition fields:
-
-- `item`: The item to track.
-
-### `questlog:item_break`
-Tracks the number of items broken (ex. shovel) by the player.
-
-Additional definition fields:
-
-- `item`: The item to track.
-
-### `questlog:item_pick_up`
-Tracks the number of items picked up by the player.
-
-Additional definition fields:
-
-- `item`: The item to track.
-
-### `questlog:item_use`
-Tracks the number of items used (ex. fishing rod) by the player.
-
-Additional definition fields:
-
-- `item`: The item to track.
-
-### `questlog:entity_kill`
-Tracks the number of entities killed by the player.
+### `questlog:entity_breed`
+Tracks the number of times the player breeds entities.
 
 Additional definition fields:
 
 - `entity`: The entity to track.
 
 ### `questlog:entity_death`
-Tracks the number of times the player has died to a specific entity.
+Tracks the number of times the player dies to a specific entity.
 
 Additional definition fields:
 
 - `entity`: The entity to track.
 
-  
+### `questlog:entity_kill`
+Tracks the number of a specific type of entity the player kills.
+
+Additional definition fields:
+
+- `entity`: The entity to track.
+
+### `questlog:item_craft`
+Tracks the number of a specific item the player crafts.
+
+Additional definition fields:
+
+- `item`: The item to track.
+
+### `questlog:item_drop`
+Tracks the number of a specific item the player drops.
+
+Additional definition fields:
+
+- `item`: The item to track.
+
+### `questlog:item_equip`
+Tracks the number of times the player equips a specific item.
+
+Additional definition fields:
+
+- `item`: The item to track.
+- `slot`: The equipment slot to track.
+
+### `questlog:item_obtain`
+Tracks the number of a specific item the player obtains.
+
+Additional definition fields:
+
+- `item`: The item to track.
+
+### `questlog:item_pickup`
+Tracks the number of a specific item the player picks up.
+
+Additional definition fields:
+
+- `item`: The item to track.
+
+### `questlog:item_use`
+Tracks the number of times the player uses a specific item.
+
+Additional definition fields:
+
+- `item`: The item to track.
+
+### `questlog:visit_biome`
+Tracks the number of times the player visits a specific biome.
+
+Additional definition fields:
+
+- `biome`: The biome to track.
+
+### `questlog:visit_dimension`
+Tracks the number of times the player visits a specific dimension.
+
+Additional definition fields:
+
+- `dimension`: The dimension to track.
+
+### `questlog:visit_position`
+Tracks the number of times the player visits a specific position.
+
+Additional definition fields:
+
+- `bounds`: The bounding box of the position to track. Contains the following fields (all optional, default to extrema):
+      - `bounds.minX`: The minimum X coordinate of the bounding box.
+      - `bounds.minY`: The minimum Y coordinate of the bounding box.
+      - `bounds.minZ`: The minimum Z coordinate of the bounding box.
+      - `bounds.maxX`: The maximum X coordinate of the bounding box.
+      - `bounds.maxY`: The maximum Y coordinate of the bounding box.
+      - `bounds.maxZ`: The maximum Z coordinate of the bounding box.
+
+### `questlog:trample`
+Tracks the number of times the player tramples farmland.
+
+### `questlog:enchant`
+Tracks the number of times the player enchants an item with a specific enchantment.
+
+Additional definition fields:
+
+- `enchantment` (optional): The enchantment to track.
+- `level` (optional, defaults to 1): The level of the enchantment to track.
+- `item` (optional): The item to track.
+
+If `enchantment` is not specified, the stat will track any enchantment.
+If `item` is not specified, the stat will track any item.
+If `level` is not specified, the stat will track any level.
+If nothing is specified, the quest type will track any enchantment event.

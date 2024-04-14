@@ -1,4 +1,4 @@
-Quest rewards are defined in the `rewards` property of a quest. They are a list of reward objects, each of which can be one of the following types:
+Quest rewards are defined in the `rewards` property of a quest. They are a list of reward objects, each of which can be one of the following types: res
 
 ### `questlog:item`
 Gives the player an item
