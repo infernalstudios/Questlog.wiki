@@ -186,12 +186,17 @@ Tracks the number of times the player visits a specific position.
 Additional definition fields:
 
 - `bounds`: The bounding box of the position to track. Contains the following fields (all optional, default to extrema):
-      - `bounds.minX`: The minimum X coordinate of the bounding box.
-      - `bounds.minY`: The minimum Y coordinate of the bounding box.
-      - `bounds.minZ`: The minimum Z coordinate of the bounding box.
-      - `bounds.maxX`: The maximum X coordinate of the bounding box.
-      - `bounds.maxY`: The maximum Y coordinate of the bounding box.
-      - `bounds.maxZ`: The maximum Z coordinate of the bounding box.
+  - `bounds.minX`: The minimum X coordinate of the bounding box.
+
+  - `bounds.minY`: The minimum Y coordinate of the bounding box.
+
+  - `bounds.minZ`: The minimum Z coordinate of the bounding box.
+
+  - `bounds.maxX`: The maximum X coordinate of the bounding box.
+
+  - `bounds.maxY`: The maximum Y coordinate of the bounding box.
+
+  - `bounds.maxZ`: The maximum Z coordinate of the bounding box.
 
 ### `questlog:trample`
 Tracks the number of times the player tramples farmland.
