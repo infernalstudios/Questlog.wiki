@@ -93,14 +93,14 @@ Tracks the number of blocks mined by the player.
 
 Additional definition fields:
 
-- `block`: The block to track.
+- `block`: The block to track. May be the block itself or a tag prefixed with `#`.
 
 ### `questlog:block_place`
 Tracks the number of blocks placed by the player.
 
 Additional definition fields:
 
-- `block`: The block to track.
+- `block`: The block to track. May be the block itself or a tag prefixed with `#`.
 
 ### `questlog:entity_breed`
 Tracks the number of times the player breeds entities.
@@ -128,21 +128,21 @@ Tracks the number of a specific item the player crafts.
 
 Additional definition fields:
 
-- `item`: The item to track.
+- `item`: The item to track. May be the item itself or a tag prefixed with `#`.
 
 ### `questlog:item_drop`
 Tracks the number of a specific item the player drops.
 
 Additional definition fields:
 
-- `item`: The item to track.
+- `item`: The item to track. May be the item itself or a tag prefixed with `#`.
 
 ### `questlog:item_equip`
 Tracks the number of times the player equips a specific item.
 
 Additional definition fields:
 
-- `item`: The item to track.
+- `item`: The item to track. May be the item itself or a tag prefixed with `#`.
 - `slot`: The equipment slot to track.
 
 ### `questlog:item_obtain`
@@ -150,21 +150,21 @@ Tracks the number of a specific item the player obtains.
 
 Additional definition fields:
 
-- `item`: The item to track.
+- `item`: The item to track. May be the item itself or a tag prefixed with `#`.
 
 ### `questlog:item_pickup`
 Tracks the number of a specific item the player picks up.
 
 Additional definition fields:
 
-- `item`: The item to track.
+- `item`: The item to track. May be the item itself or a tag prefixed with `#`.
 
 ### `questlog:item_use`
 Tracks the number of times the player uses a specific item.
 
 Additional definition fields:
 
-- `item`: The item to track.
+- `item`: The item to track. May be the item itself or a tag prefixed with `#`.
 
 ### `questlog:visit_biome`
 Tracks the number of times the player visits a specific biome.
@@ -214,3 +214,10 @@ If `enchantment` is not specified, the stat will track any enchantment.
 If `item` is not specified, the stat will track any item.
 If `level` is not specified, the stat will track any level.
 If nothing is specified, the quest type will track any enchantment event.
+
+### `questlog:effect_added`
+Tracks the number of times the player gains a specific effect.
+
+Additional definition fields:
+
+- `effect`: The effect to track.
