@@ -10,7 +10,9 @@ To add quest definitions, you need to create a JSON file for each quest. These J
 - `display`: Contains the display information for the quest. It should have the following fields:
     - `title`: Title of the quest. Shown in the quest GUI and notifications.
     - `description`: Description of the quest. Shown in quest details.
-    - `icon` (optional): Resource location of the quest icon. This should be a string in the format `namespace:path/to/texture.png`. The texture must be a 16x16 PNG file.
+    - `icon` (optional): Object containing the quest icon. Only one of the following may be defined:
+        - `texture`: Resource location of the texture. This should be a string in the format `namespace:path/to/texture.png`. The texture must be a 16x16 PNG file.
+        - `item`: Resource location of the item. This should be an item ID, such as `minecraft:stone`.
     - `translatable` (optional, default: false): Whether the title and description should be interpreted as translatable keys. Set this to `true` if you want to use language files to localize the quest text.
 
 Additional fields may be added to the JSON file depending on the type of quest.
