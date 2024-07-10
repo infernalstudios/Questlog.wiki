@@ -1,4 +1,4 @@
-<h2 align="center">How to read this documentation?</h2>
+<h1 align="center">How to read this documentation?</h1>
 
 You should be familiar with JSON syntax to understand this documentation.
 
