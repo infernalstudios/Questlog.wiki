@@ -2,7 +2,7 @@
 
 You should be familiar with JSON syntax to understand this documentation.
 
-Every type has it's respective section in the documentation.
+Every type has it's respective section in the documentation.<br>
 Each section contains a description of the type, and a list of properties (if applicable) that the type has.
 
 ### Symbols
