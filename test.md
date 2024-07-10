@@ -1,1 +1,1 @@
-[test](/Quest-Types)
+[test](./Quest-Types)
