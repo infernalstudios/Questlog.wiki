@@ -1,34 +1,198 @@
-To add quest definitions, you need to create a JSON file for each quest. These JSON files should be placed in the `quests` directory of your mod's resources. The JSON file should contain the following fields:
 
-- `type`: Determines the type of the quest. A full list is viewable in the [Quest Types](#quest-types) section.
-- `total`: Determines the number of units required to complete the quest.
+## Quest
+To add quest definitions, you need to create a JSON file for each quest.
+These JSON files should be placed in the `quests` directory of your datapack.
 
-- `reward` (optional): See [Quest Rewards](#quest-rewards) for more information.
-- `conditions` (optional): See [Quest Conditions](#quest-conditions) for more information.
-- `triggers` (optional): See [Quest Triggers](#quest-triggers) for more information.
+Note: There are no defaults for `triggers`, `objectives`, and `rewards`, they are always required, even if it's an empty array.  
+<pre>
+{
+  // A list of objectives that will trigger the quest to appear and start tracking the quest's objective goals.
+  // If the array is empty, the quest will be available to start immediately.
+  <strong>triggers</strong>: <a href="#Objective">Objective</a>[],
 
-- `display`: Contains the display information for the quest. It should have the following fields:
-    - `title`: Title of the quest. Shown in the quest GUI and notifications.
-    - `description`: Description of the quest. Shown in quest details.
-    - `icon` (optional): Object containing the quest icon. Only one of the following may be defined:
-        - `texture`: Resource location of the texture. This should be a string in the format `namespace:path/to/texture.png`. The texture must be a 16x16 PNG file.
-        - `item`: Resource location of the item. This should be an item ID, such as `minecraft:stone`.
-    - `translatable` (optional, default: false): Whether the title and description should be interpreted as translatable keys. Set this to `true` if you want to use language files to localize the quest text.
+  // A list of objectives that the player must complete to finish the quest.
+  // If the array is empty, the quest will be completed immediately.
+  <strong>objectives</strong>: <a href="#Objective">Objective</a>[],
 
-Additional fields may be added to the JSON file depending on the type of quest.
-For example, a block mining quest may require a `block` field to specify the block type to mine.
-_(See: [Quest Types](#quest-types))_
+  // A list of rewards that the player will receive upon completing the quest.
+  // If the array is empty, the player will receive no rewards.
+  <strong>rewards</strong>: <a href="#Reward">Reward</a>[],
 
-Here is an example of a quest definition:
+  // The display information for the quest.
+  <strong>display</strong>: <a href="#QuestDisplay">QuestDisplay</a>,
+}
+</pre>
 
+Example: 
 ```json
 {
-  "type": "questlog:block_mine",
-  "total": 100,
+  "triggers": [],
+  "objectives": [
+    {
+     "type": "questlog:block_mine",
+     "total": 100,
+    },
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "amount": 100,
+      "levels": false,
+      "instant": true,
+      "display": {
+        "name": "100 Experience",
+        "icon": { "item": "minecraft:experience_bottle" }
+      }
+    }
+  ],
   "display": {
       "title": "Mine 100 Stone",
       "description": "Mine 100 stone blocks.",
       "icon": "minecraft:textures/item/stone.png",
   }
 }
+```
+## Objective
+An objective is a task that the player must complete to finish a quest.
+Objectives can be anything from killing a mob to crafting an item.  
+<pre>
+{
+  // The type of objective.
+  // Some types of objectives may require additional properties, for example, a block mining quest
+  // requires a "block" field to specify the block type to mine.
+  // 
+  // See <a href="./Objective-Types">Objective Types</a> for a list of built-in objective types.
+  <strong>type</strong>: <a href="#ResourceLocation">ResourceLocation</a>,
+
+  // The total number of times the player must complete the set task to finish the objective.
+  // For example, if the objective is to mine 100 stone blocks, the total would be `100`.
+  <strong>total</strong>: number,
+
+  // The display information for the objective.
+  // If not provided, the objective will use the default display information for its type.
+  // 
+  // If this objective is a trigger, this will be disregarded.
+  <strong>display</strong>?: <a href="#ObjectiveDisplay">ObjectiveDisplay</a>,
+}
+</pre>
+
+## Reward
+Rewards are items or other benefits that the player receives upon completing a quest.<br>
+They only show up in the quest details after the quest is completed.  
+<pre>
+{
+  // The type of reward. Some types of rewards may require additional properties.
+  // See <a href="./Reward-Types">Reward Types</a> for a list of built-in reward types.
+  <strong>type</strong>: <a href="#ResourceLocation">ResourceLocation</a>,
+
+  // Determines if the player will receive the reward instantly upon completing the quest or if
+  // they will have to claim it manually.
+  // Defaults to: false
+  <strong>instant</strong>?: boolean,
+
+  // The display information for the reward.
+  // If not provided, the reward will use the default display information for its type.
+  <strong>display</strong>?: <a href="#RewardDisplay">RewardDisplay</a>,
+}
+</pre>
+
+## QuestDisplay
+<pre>
+{
+  // The title of the quest.
+  // Example: `"Mine 100 Stone"`
+  <strong>title</strong>: string,
+
+  // The description of the quest. May contain line breaks (`\n`), or formatting codes using `§`.
+  // Example: `"Mine 100 stone blocks."`
+  <strong>description</strong>: string,
+
+  // The icon to display for the quest.
+  // This is used in the quest log and in the quest start toast.
+  // If not provided, no icon will be displayed.
+  <strong>icon</strong>?: <a href="#Renderable">Renderable</a>,
+
+  // Whether the title and description are translatable strings.
+  // If true, the title and description will be treated as translation keys,
+  // and the client will attempt to translate them using the player's language settings.
+  // Defaults to: false
+  <strong>translatable</strong>?: boolean,
+}
+</pre>
+
+## ObjectiveDisplay
+<pre>
+{
+  // The name of the objective.
+  // Example: `"Mine 100 Stone"`
+  <strong>name</strong>: string,
+
+  // The icon to display for the objective.
+  // This is used in the quest details screen.
+  // If not provided, no icon will be displayed.
+  <strong>icon</strong>?: <a href="#Renderable">Renderable</a>,
+
+  // Whether the name is a translatable string.
+  // If true, the name will be treated as a translation key,
+  // and the client will attempt to translate it using the player's language settings.
+  // Defaults to: false
+  <strong>translatable</strong>?: boolean,
+}
+</pre>
+
+## RewardDisplay
+<pre>
+{
+  // The name of the reward.
+  // Example: `"100 Experience"`
+  <strong>name</strong>: string,
+
+  // The icon to display for the reward.
+  // This is used in the quest details screen.
+  // If not provided, the reward will use the default icon for its type.
+  <strong>icon</strong>?: <a href="#Renderable">Renderable</a>,
+
+  // Whether the name is a translatable string.
+  // If true, the name will be treated as a translation key,
+  // and the client will attempt to translate it using the player's language settings.
+  // Defaults to: false
+  <strong>translatable</strong>?: boolean,
+}
+</pre>
+
+## ResourceLocation
+A resource location is a string that identifies a resource in the game.<br>
+It is formatted as `namespace:path`. You may have seen this in Minecraft's
+item IDs, such as `minecraft:diamond_sword`.  
+Type: string
+
+## Renderable
+This provides a way to specify a texture or item to be rendered as an icon in the game.  
+Type: [Texture](#Texture) | [Item](#Item)
+
+## Texture
+The path to the texture file.<br>
+This texture should always be a 16x16 image.  
+<pre>
+{
+  <strong>texture</strong>: <a href="#ResourceLocation">ResourceLocation</a>,
+}
+</pre>
+
+Example: 
+```json
+{ "texture": "minecraft:textures/mob_effect/luck.png" }
+```
+## Item
+Item ID to be used for rendering.<br>
+This mod respects item models, so you can use any item ID here, not just regular 2d items.  
+<pre>
+{
+  <strong>item</strong>: <a href="#ResourceLocation">ResourceLocation</a>,
+}
+</pre>
+
+Example: 
+```json
+{ "item": "minecraft:grass_block" }
 ```
