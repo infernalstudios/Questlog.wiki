@@ -1,0 +1,1 @@
+[test](/Quest-Types)
