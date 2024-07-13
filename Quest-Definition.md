@@ -117,6 +117,15 @@ They only show up in the quest details after the quest is completed.
   // and the client will attempt to translate them using the player's language settings.
   // Defaults to: false
   <strong>translatable</strong>?: boolean,
+
+  // The sound to play when the quest is completed or triggered.
+  <strong>sound</strong>?: <a href="#QuestSoundOptions">QuestSoundOptions</a>,
+
+  // The background to display for the quest.
+  <strong>background</strong>?: <a href="#Texture">Texture</a>,
+
+  // Notification options for the quest.
+  <strong>notification</strong>?: <a href="#NotificationOptions">NotificationOptions</a>,
 }
 </pre>
 
@@ -157,6 +166,46 @@ They only show up in the quest details after the quest is completed.
   // and the client will attempt to translate it using the player's language settings.
   // Defaults to: false
   <strong>translatable</strong>?: boolean,
+
+  // The sound to play when a reward is claimed.
+  <strong>sound</strong>?: <a href="#RewardSoundOptions">RewardSoundOptions</a>,
+}
+</pre>
+
+## QuestSoundOptions
+<pre>
+{
+  // The sound to play when a quest is completed.
+  <strong>completed</strong>?: <a href="#ResourceLocation">ResourceLocation</a>,
+
+  // The sound to play when a quest is triggered.
+  <strong>triggered</strong>?: <a href="#ResourceLocation">ResourceLocation</a>,
+}
+</pre>
+
+## RewardSoundOptions
+<pre>
+{
+  // The sound to play when a reward is claimed.
+  <strong>claimed</strong>?: <a href="#ResourceLocation">ResourceLocation</a>,
+}
+</pre>
+
+## NotificationOptions
+<pre>
+{
+  // Enables the toast notification when the quest is triggered.
+  <strong>toastOnTrigger</strong>?: boolean,
+
+  // Enables the toast notification when the quest is completed.
+  <strong>toastOnComplete</strong>?: boolean,
+
+  // Determines whether to show a popup (read more in <a href="./Popup">Popup</a>)
+  <strong>popup</strong>?: boolean,
+
+  // Hides the quest from the quest log.
+  // This is useful for quests that should only show a popup.
+  <strong>hidden</strong>?: boolean,
 }
 </pre>
 
