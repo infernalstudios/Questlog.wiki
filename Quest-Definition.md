@@ -200,7 +200,7 @@ They only show up in the quest details after the quest is completed.
   // Enables the toast notification when the quest is completed.
   <strong>toastOnComplete</strong>?: boolean,
 
-  // Determines whether to show a popup (read more in <a href="./Popup">Popup</a>)
+  // Determines whether to show a popup instead of a toast. Read more in <a href="./Popup">Popup</a>.
   <strong>popup</strong>?: boolean,
 
   // Hides the quest from the quest log.
