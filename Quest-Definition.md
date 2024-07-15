@@ -126,6 +126,10 @@ They only show up in the quest details after the quest is completed.
 
   // Notification options for the quest.
   <strong>notification</strong>?: <a href="#NotificationOptions">NotificationOptions</a>,
+
+  // Hides the quest from the quest log.
+  // This is useful for quests that should only show a popup.
+  <strong>hidden</strong>?: boolean,
 }
 </pre>
 
@@ -202,10 +206,6 @@ They only show up in the quest details after the quest is completed.
 
   // Determines whether to show a popup instead of a toast. Read more in <a href="./Popup">Popup</a>.
   <strong>popup</strong>?: boolean,
-
-  // Hides the quest from the quest log.
-  // This is useful for quests that should only show a popup.
-  <strong>hidden</strong>?: boolean,
 }
 </pre>
 
