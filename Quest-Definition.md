@@ -120,9 +120,7 @@ They only show up in the quest details after the quest is completed.
 
   // The sound to play when the quest is completed or triggered.
   <strong>sound</strong>?: <a href="#QuestSoundOptions">QuestSoundOptions</a>,
-
-  // The background to display for the quest.
-  <strong>background</strong>?: <a href="#Texture">Texture</a>,
+  <strong>style</strong>?: <a href="#StyleOptions">StyleOptions</a>,
 
   // Notification options for the quest.
   <strong>notification</strong>?: <a href="#NotificationOptions">NotificationOptions</a>,
@@ -176,6 +174,44 @@ They only show up in the quest details after the quest is completed.
 }
 </pre>
 
+## StyleOptions
+<pre>
+{
+  // The texture to use for the quest details and toasts.
+  // Defaults to: { "texture": "questlog:textures/gui/questlog.png" }
+  <strong>gui</strong>?: <a href="#Texture">Texture</a>,
+
+  // The text to use for the "Back" button in the quest details screen.
+  // This is affected by the `translatable` option.
+  // Defaults to: "gui.back" translation
+  <strong>buttonText</strong>?: string,
+
+  // The text color to use for the description, objective, reward, and button text.
+  // Defaults to: "#4C381B"
+  <strong>textColor</strong>: string,
+
+  // The color to use when drawing details (anything other than text that's not in the texture).
+  // Defaults to: "#987C5300"
+  <strong>detailColor</strong>: string,
+
+  // The color to use for the "Completed" and "Collected" text for objectives and rewards.
+  // Defaults to: "#529E52"
+  <strong>completedTextColor</strong>: string,
+
+  // The color to use for the button text when the button is hovered over.
+  // Defaults to: "#FFFFFF"
+  <strong>hoveredTextColor</strong>: string,
+
+  // The color to use for the quest title.
+  // Defaults to: "#4C381B"
+  <strong>titleColor</strong>: string,
+
+  // The color to use for the progress text for objectives and rewards when they're unclaimed.
+  // Defaults to: "#9E7852"
+  <strong>progressTextColor</strong>: string,
+}
+</pre>
+
 ## QuestSoundOptions
 <pre>
 {
@@ -204,44 +240,7 @@ They only show up in the quest details after the quest is completed.
   // Enables the toast notification when the quest is completed.
   <strong>toastOnComplete</strong>?: boolean,
 
-  // Determines whether to show a popup instead of a toast. Read more in <a href="./Popup">Popup</a>.
+  // Determines whether to show a popup on trigger instead of a toast. Read more in <a href="./Popup">Popup</a>.
   <strong>popup</strong>?: boolean,
 }
 </pre>
-
-## ResourceLocation
-A resource location is a string that identifies a resource in the game.<br>
-It is formatted as `namespace:path`. You may have seen this in Minecraft's
-item IDs, such as `minecraft:diamond_sword`.  
-Type: string
-
-## Renderable
-This provides a way to specify a texture or item to be rendered as an icon in the game.  
-Type: [Texture](#Texture) | [Item](#Item)
-
-## Texture
-The path to the texture file.<br>
-This texture should always be a 16x16 image.  
-<pre>
-{
-  <strong>texture</strong>: <a href="#ResourceLocation">ResourceLocation</a>,
-}
-</pre>
-
-Example: 
-```json
-{ "texture": "minecraft:textures/mob_effect/luck.png" }
-```
-## Item
-Item ID to be used for rendering.<br>
-This mod respects item models, so you can use any item ID here, not just regular 2d items.  
-<pre>
-{
-  <strong>item</strong>: <a href="#ResourceLocation">ResourceLocation</a>,
-}
-</pre>
-
-Example: 
-```json
-{ "item": "minecraft:grass_block" }
-```
