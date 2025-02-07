@@ -26,9 +26,3 @@ Gives the player loot from a loot table
 
 #### Properties
 - `loot_table`: The loot table to give the player
-
-### `questlog:quest`
-Gives the player a quest
-
-#### Properties
-- `quest`: The quest to give the player (by definition path)
