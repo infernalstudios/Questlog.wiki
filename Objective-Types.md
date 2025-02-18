@@ -154,6 +154,7 @@ Additional definition fields:
 
 ### `questlog:item_pickup`
 Tracks the number of a specific item the player picks up.
+Note: Does not work on Fabric yet
 
 Additional definition fields:
 
