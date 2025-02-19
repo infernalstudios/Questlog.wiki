@@ -8,11 +8,11 @@ Gives the player an item
 - `count` (optional, default: 1): The amount of the item to give the player
 
 ### `questlog:command`
-Runs a command as the player
+Runs a command as the player, at the player's position. If `permission_level` is specified, the command is run with that permission level.
 
 #### Properties
-- `command`: The command to run
-- `permission_level` (optional, default: 2): The command's permission level, when ran as the player (player needn't have this permission level)
+- `command`: The command to run, must be prefixed with `/`.
+- `permission_level` (optional, default: 2): The command's permission level, when ran as the player (player needn't have this permission level). See: [Java Edition Commands - minecraft.wiki](https://minecraft.wiki/w/Commands#Available_in_Java_Edition)
 
 ### `questlog:experience`
 Gives the player experience
@@ -22,7 +22,11 @@ Gives the player experience
 - `level` (optional, default: false): Whether to give the player levels instead of points
 
 ### `questlog:loot_table`
-Gives the player loot from a loot table
+Gives the player loot from a loot table. The loot context is set as such:
+ - This entity: player
+ - Origin: player's position
+ - Killer entity: player
+ - Level: the world the player is in
 
 #### Properties
-- `loot_table`: The loot table to give the player
+- `loot_table`: The loot table to give the player. If the table does not exist, it will log an error in the log.
