@@ -1,12 +1,14 @@
 ### `questlog:stat`
-Uses the player's stats to track progress. 
+Uses the player's statistics to track progress.
+Every time the server updates the specified statistic, the completion amount goes up by that value.
 
 Additional definition fields:
 
 - `stat`: The stat to track. See below for a list of valid stats.
 - `trackSinceStart` (optional, default: true):<br>
-      If true, the stat's value will be tracked since the creation of the quest.<br>
-      If false, the stat's value will be the player's total stat value.
+      By default (true), value will be tracked and incremented since the creation of the quest.<br>
+      If set to false, the completion value will be the player's total stat value.
+      This may be useful for something that may want to check a global statistic amount instead of the change of that statistic since the start of the quest.
 
 <details>
     <summary>List of stats</summary>
@@ -107,24 +109,24 @@ Tracks the number of times the player breeds entities.
 
 Additional definition fields:
 
-- `entity`: The entity to track.
+- `entity`: The entity to track. Does not support tags yet.
 
 ### `questlog:entity_death`
 Tracks the number of times the player dies to a specific entity.
 
 Additional definition fields:
 
-- `entity`: The entity to track.
+- `entity`: The entity to track. Does not support tags yet.
 
 ### `questlog:entity_kill`
 Tracks the number of a specific type of entity the player kills.
 
 Additional definition fields:
 
-- `entity`: The entity to track.
+- `entity`: The entity to track. Does not support tags yet.
 
 ### `questlog:item_craft`
-Tracks the number of a specific item the player crafts.
+Tracks the number of a specific item the player crafts. This also tracks smelting recipes.
 
 Additional definition fields:
 
@@ -146,7 +148,7 @@ Additional definition fields:
 - `slot`: The equipment slot to track.
 
 ### `questlog:item_obtain`
-Tracks the number of a specific item the player obtains.
+Tracks the number of a specific item the player obtains. This method checks the entire inventory every second, and is generally not the option you're looking for. Avoid using this unless absolutely necessary.
 
 Additional definition fields:
 
@@ -172,14 +174,14 @@ Tracks the number of times the player visits a specific biome.
 
 Additional definition fields:
 
-- `biome`: The biome to track.
+- `biome`: The biome to track. Does not support tags yet.
 
 ### `questlog:visit_dimension`
 Tracks the number of times the player visits a specific dimension.
 
 Additional definition fields:
 
-- `dimension`: The dimension to track.
+- `dimension`: The dimension to track. Does not support tags yet.
 
 ### `questlog:visit_position`
 Tracks the number of times the player visits a specific position.
@@ -200,7 +202,7 @@ Additional definition fields:
   - `bounds.maxZ`: The maximum Z coordinate of the bounding box.
 
 ### `questlog:trample`
-Tracks the number of times the player tramples farmland.
+Tracks the number of times the player tramples farmland. This also works with modded farmland (so long the block extends `FarmBlock`), like Farmer's Delight's Rich Soil.
 
 ### `questlog:enchant`
 Tracks the number of times the player enchants an item with a specific enchantment.
@@ -215,9 +217,10 @@ If `enchantment` is not specified, the stat will track any enchantment.
 If `item` is not specified, the stat will track any item.
 If `level` is not specified, the stat will track any level.
 If nothing is specified, the quest type will track any enchantment event.
+These fields are additive, they will only count if every specified predicate tests true.
 
 ### `questlog:effect_added`
-Tracks the number of times the player gains a specific effect.
+Tracks the number of times the player gains a specific effect. Does not support tags yet.
 
 Additional definition fields:
 
