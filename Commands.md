@@ -26,9 +26,6 @@ Equivalent to `/questlog <quest> trigger <trigger> set 0`.
 ### `/questlog <quest> trigger reset`
 Equivalent to running `/questlog <quest> trigger <trigger> reset` for every trigger.
 
-### `/questlog <quest> objective`
-Completes all quest's objectives.
-
 ### `/questlog <quest> objective <objective> set [amount]`
 If an amount is specified, sets the objective's completion value to the amount.<br>
 Otherwise, completes the objective.
