@@ -22,16 +22,16 @@ If an amount is specified, sets the trigger's completion value to the amount.<br
 Otherwise, completes the trigger.
 
 ### `/questlog <quest> trigger set`
-Completes all quest's triggers.
+Completes all quest's triggers.<br>
 Equivalent to running `/questlog <quest> trigger <trigger> set` for every trigger.<br>
 Cannot specify the amount, since triggers' total value can vary.
 
 ### `/questlog <quest> trigger <trigger> reset`
-Resets the given quest's trigger.
+Resets the given quest's trigger.<br>
 Equivalent to `/questlog <quest> trigger <trigger> set 0`.
 
 ### `/questlog <quest> trigger reset`
-Resets all quest's triggers
+Resets all quest's triggers<br>
 Equivalent to running `/questlog <quest> trigger <trigger> reset` for every trigger.
 
 ### `/questlog <quest> objective <objective> set [amount]`
@@ -39,28 +39,28 @@ If an amount is specified, sets the objective's completion value to the amount.<
 Otherwise, completes the objective.
 
 ### `/questlog <quest> objective set`
-Completes all quest's objectives.
+Completes all quest's objectives.<br>
 Equivalent to running `/questlog <quest> objective <objective> set` for every objective.<br>
 Cannot specify the amount, since objectives' total value can vary.
 
 ### `/questlog <quest> objective <objective> reset`
-Resets a given quest's objective.
+Resets a given quest's objective.<br>
 Equivalent to `/questlog <quest> objective <objective> set 0`.
 
 ### `/questlog <quest> objective reset`
-Resets all quest's objectives.
+Resets all quest's objectives.<br>
 Equivalent to running `/questlog <quest> objective <objective> reset` for every objective.
 
 ### `/questlog <quest> reward <reward> collect`
 Collects the specific reward (along with it's specific effect), regardless of the quest's completion/trigger state.
 
 ### `/questlog <quest> reward collect`
-Collects all quest's rewards.
+Collects all quest's rewards.<br>
 Equivalent to running `/questlog <quest> reward <reward> collect` for every reward.
 
 ### `/questlog <quest> reward <reward> uncollect`
 Uncollects the specific reward if it has already been collected. Does not revert it's effect.
 
 ### `/questlog <quest> reward uncollect`
-Uncollects all quest's rewards. Does not revert their effects.
+Uncollects all quest's rewards. Does not revert their effects.<br>
 Equivalent to running `/questlog <quest> reward <reward> uncollect` for every reward.
