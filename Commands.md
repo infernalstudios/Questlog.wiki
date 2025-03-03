@@ -53,7 +53,8 @@ Equivalent to running `/questlog <quest> objective <objective> reset` for every 
 
 ### `/questlog <quest> reward <reward> collect`
 Collects the specific reward (along with it's specific effect), regardless of the quest's completion/trigger state.<br>
-If a reward is already collected, will not collect it again.
+If a reward is already collected, will not collect it again.<br>
+Does not play the reward sound if it's specified, as the command is ran server-side and sounds are client-side.
 
 ### `/questlog <quest> reward collect`
 Collects all quest's rewards.<br>
