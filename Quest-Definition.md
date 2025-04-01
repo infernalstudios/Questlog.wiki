@@ -30,8 +30,8 @@ Example:
   "objectives": [
     {
      "type": "questlog:block_mine",
-     "total": 100,
-    },
+     "total": 100
+    }
   ],
   "rewards": [
     {
@@ -48,7 +48,7 @@ Example:
   "display": {
       "title": "Mine 100 Stone",
       "description": "Mine 100 stone blocks.",
-      "icon": "minecraft:textures/item/stone.png",
+      "icon": "minecraft:textures/item/stone.png"
   }
 }
 ```
