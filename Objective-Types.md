@@ -125,6 +125,13 @@ Additional definition fields:
 
 - `entity`: The entity to track. Does not support tags yet.
 
+### `questlog:entity_tame`
+Tracks the number of a specific type of entity the player tames.
+
+Additional definition fields:
+
+- `entity`: The entity to track. Does not support tags yet.
+
 ### `questlog:item_craft`
 Tracks the number of a specific item the player crafts. This also tracks smelting recipes.
 
