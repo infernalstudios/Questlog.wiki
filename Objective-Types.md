@@ -225,3 +225,10 @@ Tracks the number of times the player gains a specific effect. Does not support 
 Additional definition fields:
 
 - `effect`: The effect to track.
+
+### `questlog:visit_structure`
+Tracks the number of times the player is in a structure.
+
+Additional definition fields:
+
+- `structure`: The structure to check.
