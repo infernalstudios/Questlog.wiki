@@ -10,7 +10,7 @@ Arguments written within `<>` are required, where as within `[]` are not.<br>
 ## Caveat
 Triggers and Objectives of type `questlog:quest_complete` do not change their values when a quest is synthetically reset/uncompleted using commands.
 
-### Permissions
+## Permissions
 The player executing (or the command block or whatever) these commands must have a permission level of at least 2 (`/op` and `/deop` commands).<br>
 Note: due to an oversight, until and including Questlog 1.0.3, the commands could be executed by any player.
 
